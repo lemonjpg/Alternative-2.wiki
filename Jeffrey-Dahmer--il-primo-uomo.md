@@ -1,0 +1,1 @@
+Adamo,creato da dio e non riconosciuto da nessuno,morto a soli 34 anni,io voglio parlare di una persona che non ha avuto una vita,lui ha pagato le sue colpe,altri sbagliano tantissimo e conducono una vita bellissima ![Gomma magica](https://i.postimg.cc/G2ZVm1q6/unnamed-1.jpg)
